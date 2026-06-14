@@ -1,0 +1,13 @@
+[project]
+name = "optimal-execution-ml-slippage"
+version = "0.1.0"
+description = "ML slippage forecasting + constrained execution optimizer, backtested vs TWAP/VWAP"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100

@@ -1,0 +1,7 @@
+# Normalize line endings: store text as LF in the repo, check out native locally.
+* text=auto eol=lf
+
+# Treat figures as binary so they are never line-ending munged.
+*.png binary
+*.pkl binary
+*.joblib binary

@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Generated data (regenerable; figures under reports/figures ARE committed so the
+# README renders on GitHub)
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+*.pkl
+*.joblib
+
+# Local tooling config
+.claude/settings.local.json
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/

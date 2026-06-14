@@ -1,0 +1,4 @@
+Q_frac_capacity,quantity,static_cost,naive_cost,aware_cost,naive_improvement,aware_improvement,static_leftover,aware_leftover
+0.45,89500.0,5.2882,5.3827,5.3934,-0.0945,-0.1053,0.0,0.0
+0.7,139200.0,6.9571,7.2936,7.2295,-0.3365,-0.2724,1082.7389,1908.2854
+0.9,178900.0,9.6611,10.5085,10.3988,-0.8474,-0.7378,8159.7562,11677.0078
